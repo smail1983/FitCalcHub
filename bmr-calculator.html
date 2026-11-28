@@ -11,7 +11,7 @@
 
 <script>(function(s){s.dataset.zone='11936432',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
 </head>
-<body><div class="nav"><div class="nav-inner"><a class="logo" href="/">FitCalcHub</a><div class="nav-links"><a href="/">Home</a><a href="calculators.html">Calculators</a><a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div></div>
+<body><div class="nav"><div class="nav-inner"><a class="logo" href="/">FitCalcHub</a><div class="nav-links" id="site-menu"><a href="/">Home</a><a href="calculators.html">Calculators</a><a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a></div><button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button></div></div>
 <main class="container"><div class="page"><a class="back" href="calculators.html">← Calculators</a><h1>BMR Calculator</h1>
 <p>Estimate how many calories your body uses at rest with the Mifflin-St Jeor equation.</p>
 <div class="card"><div class="form-grid">
@@ -35,4 +35,4 @@
   </div>
   <p>© 2026 FitCalcHub. For informational purposes only.</p>
 </footer>
-<script>document.getElementById('go').addEventListener('click',()=>{const s=document.getElementById('sex').value,a=+document.getElementById('age').value,w=+document.getElementById('weight').value,h=+document.getElementById('height').value;if(!(a>=18&&w>0&&h>0)){result.textContent='Please enter valid adult age, weight and height.';return;}const b=s==='male'?10*(w/2.20462)+6.25*(h*2.54)-5*a+5:10*(w/2.20462)+6.25*(h*2.54)-5*a-161;result.textContent=Math.round(b)+' kcal/day estimated BMR';});</script></body></html>
+<script>document.getElementById('go').addEventListener('click',()=>{const s=document.getElementById('sex').value,a=+document.getElementById('age').value,w=+document.getElementById('weight').value,h=+document.getElementById('height').value;if(!(a>=18&&w>0&&h>0)){result.textContent='Please enter valid adult age, weight and height.';return;}const b=s==='male'?10*(w/2.20462)+6.25*(h*2.54)-5*a+5:10*(w/2.20462)+6.25*(h*2.54)-5*a-161;result.textContent=Math.round(b)+' kcal/day estimated BMR';});</script><script>const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".nav-links");menu?.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")==="true";menu.setAttribute("aria-expanded",String(!open));nav?.classList.toggle("is-open",!open);});</script></body></html>
