@@ -421,3 +421,39 @@ footer > p:last-child::after {
   .modern-article-cta{margin:40px 16px;padding:30px 22px;flex-direction:column;text-align:center}
   .modern-article-cta .home-btn{width:100%}
 }
+
+
+/* Accessible mobile navigation for legacy pages without a menu toggle */
+@media (max-width: 950px) {
+  .nav-inner:not(:has(.menu-toggle)) {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .nav-inner:not(:has(.menu-toggle)) .nav-links {
+    display: flex !important;
+    position: static !important;
+    inset: auto !important;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px 14px;
+    padding: 8px 0 10px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .nav-inner:not(:has(.menu-toggle)) .nav-links a {
+    padding: 7px 3px;
+    font-size: .88rem;
+  }
+
+  .nav-inner:not(:has(.menu-toggle)) .nav-links a.active:after {
+    bottom: 0;
+  }
+}
