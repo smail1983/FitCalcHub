@@ -214,7 +214,7 @@ footer p{font-size:.86rem}
 
 /* Footer credit */
 footer > p:last-child{font-size:0}
-footer > p:last-child::after{content:"© 2026 FitCalcHub. Smail Albadraoui";font-size:.86rem;color:#9fb0bc}
+footer > p:last-child::after{content:"© 2027 FitCalcHub. Smail Albadraoui";font-size:.86rem;color:#9fb0bc}
 
 
 /* Functional mobile/tablet navigation and article filters */
