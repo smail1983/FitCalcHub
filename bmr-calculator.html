@@ -37,6 +37,6 @@
     <a href="terms.html">Terms</a>
     <a href="medical-disclaimer.html">Medical Disclaimer</a>
   </div>
-  <p>© 2026 FitCalcHub. For informational purposes only.</p>
+  <p>© 2027 FitCalcHub. For informational purposes only.</p>
 </footer>
 <script>document.getElementById('go').addEventListener('click',()=>{const s=document.getElementById('sex').value,a=+document.getElementById('age').value,w=+document.getElementById('weight').value,h=+document.getElementById('height').value;if(!(a>=18&&w>0&&h>0)){result.textContent='Please enter valid adult age, weight and height.';return;}const b=s==='male'?10*(w/2.20462)+6.25*(h*2.54)-5*a+5:10*(w/2.20462)+6.25*(h*2.54)-5*a-161;result.textContent=Math.round(b)+' kcal/day estimated BMR';});</script><script>const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".nav-links");menu?.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")==="true";menu.setAttribute("aria-expanded",String(!open));nav?.classList.toggle("is-open",!open);});</script></body></html>
